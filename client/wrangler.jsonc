@@ -1,9 +1,8 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "taskflow",
-  "main": "./src/index.js",
+  "main": "./worker.js",
   "compatibility_date": "2026-08-15",
-
   "assets": {
     "directory": "./build",
     "not_found_handling": "single-page-application"
